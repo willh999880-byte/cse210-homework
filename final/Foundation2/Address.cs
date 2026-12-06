@@ -20,7 +20,14 @@ public class Address
     public string GetAddressString(string street, string city, string state, string country)
     {
        
-        return  Console.WriteLine($"Address: {street} {city}, {state}, {country}");
+         string AddressString = ($"Address: {street} {city}, {state}, {country}");
+
+         return AddressString;
+    }
+
+    public string GetCountry()
+    {
+        return _country;
     }
 
 
