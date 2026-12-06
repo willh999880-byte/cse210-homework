@@ -19,6 +19,11 @@ public class Customer
         return _name;
     }
 
+    public Address GetAddress()
+    {
+        return _address;
+    }
+
     public bool CheckIfInUSA(Address country)
     {
         return country.In_USA();

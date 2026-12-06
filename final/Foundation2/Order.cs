@@ -20,8 +20,17 @@ public class Order
         foreach (Product product in _Products)
         {
             product.ProductCost();
-        }
 
+        }
+        
+        if (_Customer.CheckIfInUSA(_Customer.GetAddress()) == true)
+            {
+                totalprice = totalprice + 5;   
+            }
+        else
+        {
+            totalprice = totalprice + 35;
+        }
         Console.WriteLine($"Total: {totalprice}");
     }
 
