@@ -33,7 +33,7 @@ public class Order
     }
 
     public string GetProductLabel()
-    {
-        return "";
+    {       
+        return $"Customer: {_Customer}\n Product ID: {_Products[1]}";
     }
 }
