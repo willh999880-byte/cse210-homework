@@ -25,9 +25,16 @@ public class Address
          return AddressString;
     }
 
-    public string GetCountry()
+    public bool In_USA()
     {
-        return _country;
+        if(_country == "USA")
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 
 

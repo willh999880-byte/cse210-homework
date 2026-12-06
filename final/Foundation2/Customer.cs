@@ -4,9 +4,9 @@ public class Customer
 {
     private string _name;
 
-    private string _address;
+    private Address _address;
 
-    public Customer(string name, string address)
+    public Customer(string name, Address address)
     {
         _name = name;
 
@@ -14,16 +14,8 @@ public class Customer
 
     }
 
-    public bool CheckCountry(string country)
+    public bool CheckCountry(Address country)
     {
-        bool In_USA = false;
-
-        if (country == "USA")
-        {
-            In_USA = true;
-            
-        }
-
-        return In_USA;
+        return country.In_USA();
     }
 }
