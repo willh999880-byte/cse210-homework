@@ -19,19 +19,22 @@ public class Order
         double totalprice = 0;
         foreach (Product product in _Products)
         {
-            product.ProductCost();
+            double cost = product.ProductCost();
+            totalprice = totalprice += cost;
 
         }
         
         if (_Customer.CheckIfInUSA(_Customer.GetAddress()) == true)
             {
-                totalprice = totalprice + 5;   
+                totalprice = totalprice + 5;
+                Console.WriteLine($"Total: {totalprice}");   
             }
         else
         {
             totalprice = totalprice + 35;
+            Console.WriteLine($"Total: {totalprice}");
         }
-        Console.WriteLine($"Total: {totalprice}");
+        
     }
 
 
