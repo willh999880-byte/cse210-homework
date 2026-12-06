@@ -16,6 +16,6 @@ class Program
         Console.WriteLine(product1.ProductCost());
         Console.WriteLine(address1.GetAddressString());
         order1.TotalPrice();
-        order1.GetPackingLabel();
+        Console.WriteLine(order1.GetPackingLabel());
     }
 }

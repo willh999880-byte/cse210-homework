@@ -49,7 +49,7 @@ public class Order
         string packinglabel = "";  
         foreach (Product product in _Products)
         {
-           packinglabel += $"{product.GetProductName()}" + $"productid: {product.GetProductID()}\n";
+            packinglabel += $"Product: {product.GetProductName()}" + $"  productid: {product.GetProductID()}\n";
            
         }
 
