@@ -20,18 +20,18 @@ public class Order
         foreach (Product product in _Products)
         {
             double cost = product.ProductCost();
-            totalprice = totalprice += cost;
+            totalprice += cost;
 
         }
         
         if (_Customer.CheckIfInUSA(_Customer.GetAddress()) == true)
             {
-                totalprice = totalprice + 5;
+                totalprice += 5;
                 Console.WriteLine($"Total: {totalprice}");   
             }
         else
         {
-            totalprice = totalprice + 35;
+            totalprice += 35;
             Console.WriteLine($"Total: {totalprice}");
         }
         
@@ -40,7 +40,7 @@ public class Order
 
     public string GetShippingLabel()
     {
-        return $"Customer: {_Customer.GetCustomerName()}\nAddress: {_Customer.GetAddress()}";
+        return $"Customer: {_Customer.GetCustomerName()}\nAddress: {(_Customer.GetAddress()).GetAddressString()}";
     
     }
 
