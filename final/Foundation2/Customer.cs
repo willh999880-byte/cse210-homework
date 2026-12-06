@@ -14,7 +14,7 @@ public class Customer
 
     }
 
-    public bool CheckCountry(Address country)
+    public bool CheckIfInUSA(Address country)
     {
         return country.In_USA();
     }
