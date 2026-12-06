@@ -2,12 +2,12 @@
 
 public class Order
 {
-    private string _Customer;
+    private Customer _Customer;
 
     private List<Product> _Products;    
 
 
-    public Order(string Customer, List<Product> products)
+    public Order(Customer Customer, List<Product> products)
     {
         _Customer = Customer;
         _Products = products;
