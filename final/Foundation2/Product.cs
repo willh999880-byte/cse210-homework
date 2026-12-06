@@ -21,6 +21,16 @@ public class Product
         return total_cost;
     }
 
+    public string GetProductName()
+    {
+        return _name;
+    }
+
+    public string GetProductID()
+    {
+        return _Productid;
+    }
+
     //public GETTERS() TODO
     //Public SETTERS() TODO
 

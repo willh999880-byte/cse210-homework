@@ -40,12 +40,19 @@ public class Order
 
     public string GetShippingLabel()
     {
-        return "";
+        return $"Customer: {_Customer}\n Address: {_Customer.GetAddress()}";
     
     }
 
-    public string GetProductLabel()
-    {       
-        return $"Customer: {_Customer}\n Product ID: {_Products[1]}";
+    public string GetPackingLabel()
+    {    
+        string packinglabel = "";  
+        foreach (Product product in _Products)
+        {
+           packinglabel += $"{product.GetProductName()}" + $"productid: {product.GetProductID()}\n";
+           
+        }
+
+        return packinglabel;
     }
 }
