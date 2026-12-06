@@ -1,4 +1,4 @@
-using System.Net.Http.Headers;
+
 
 public class Order
 {
@@ -16,7 +16,13 @@ public class Order
 
     public void TotalPrice()
     {
-        
+        double totalprice = 0;
+        foreach (Product product in _Products)
+        {
+            product.ProductCost();
+        }
+
+        Console.WriteLine($"Total: {totalprice}");
     }
 
 

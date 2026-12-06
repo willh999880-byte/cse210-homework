@@ -24,9 +24,6 @@ public class Product
     //public GETTERS() TODO
     //Public SETTERS() TODO
 
-    public double GetProductCost()
-    {
-        return ProductCost();
-    }
+
     
 }
