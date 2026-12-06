@@ -17,10 +17,10 @@ public class Address
     }
 
 
-    public string GetAddressString(string street, string city, string state, string country)
+    public string GetAddressString()
     {
        
-         string AddressString = ($"Address: {street} {city}, {state}, {country}");
+         string AddressString = ($"Address: {_street} {_city}, {_state}, {_country}");
 
          return AddressString;
     }
