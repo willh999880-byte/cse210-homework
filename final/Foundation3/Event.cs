@@ -8,9 +8,9 @@ public abstract class Event
 
     private int _time;
 
-    private string _address;
+    private Addresses _address;
 
-    public Event(string plan, string description, string date, int time, string address)
+    public Event(string plan, string description, string date, int time, Addresses address)
     {
         _event = plan;
         _description = description;
@@ -26,19 +26,9 @@ public abstract class Event
         return _event;
     }
 
-    public virtual string EventDetails()
-    {
-        return "";
-    }
+    public abstract string EventDetails();
 
-    public string StandardDetails()
-    {
-        return $"";
+    public abstract string StandardDetails();
 
-    }
-
-    public string ShortDescription()
-    {
-        return $"";
-    }
+    public abstract string ShortDescription();
 }
