@@ -26,7 +26,10 @@ public abstract class Event
         return _event;
     }
 
-    public abstract string EventDetails();
+    public string EventDetails()
+    {
+        return $"";
+    }
 
     public abstract string StandardDetails();
 

@@ -1,4 +1,3 @@
-using System.Reflection.Metadata;
 
 public class Lectures:Event
 {
@@ -10,11 +9,6 @@ public class Lectures:Event
         _speaker = speaker;
         _capacity = capacity;
 
-    }
-
-    public override string EventDetails()
-    {
-        return $"";
     }
 
     public override string StandardDetails()
