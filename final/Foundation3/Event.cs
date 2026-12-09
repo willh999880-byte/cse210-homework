@@ -28,7 +28,7 @@ public abstract class Event
 
     public string EventDetails()
     {
-        return $"";
+        return $"{ShortDescription()}: {StandardDetails()} ";
     }
 
     public abstract string StandardDetails();
