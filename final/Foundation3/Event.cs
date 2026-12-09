@@ -26,6 +26,26 @@ public abstract class Event
         return _event;
     }
 
+    public string GetDate()
+    {
+        return _date;
+    }
+
+    public string GetDescription()
+    {
+        return _description;
+    }
+
+    public int GetTime()
+    {
+        return _time;
+    }
+
+    public Addresses GetAddresses()
+    {
+        return _address; 
+    }
+
     public string EventDetails()
     {
         return $"{ShortDescription()}: {StandardDetails()} ";

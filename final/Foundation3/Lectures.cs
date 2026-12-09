@@ -13,11 +13,11 @@ public class Lectures:Event
 
     public override string StandardDetails()
     {
-        return"";
+        return $"Title: ";
     }
 
     public override string ShortDescription()
     {
-        return "";
+        return $"Event Type:Lectures  Title:{_speaker}'s Lecture Date:{GetDate()}";
     }
 }
