@@ -12,7 +12,7 @@ public class Receptions : Event
 
     public override string EventSpecificDetails()
     {
-        return $"Event Type:Reception\n RSVP Email:{_RSVP}";
+        return $"Event Type:Reception\nRSVP Email:{_RSVP}";
     }
      public override string StandardDetails()
     {

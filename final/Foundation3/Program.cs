@@ -12,8 +12,8 @@ class Program
        Event event2 = new Receptions("Resend@gmail.com", address2);
        Event event3 = new OutdoorGatherings("Rainy",address3);
 
-       Console.WriteLine($"{event1.EventDetails()}\n{event1.ShortDescription()}");
-       Console.WriteLine($"{event2.EventDetails()}\n{event2.ShortDescription()}");
-       Console.WriteLine($"{event3.EventDetails()}\n{event3.ShortDescription()}");
+       Console.WriteLine($"{event1.EventDetails()}\n{event1.ShortDescription()}\n");
+       Console.WriteLine($"{event2.EventDetails()}\n{event2.ShortDescription()}\n");
+       Console.WriteLine($"{event3.EventDetails()}\n{event3.ShortDescription()}\n");
     }
 }
