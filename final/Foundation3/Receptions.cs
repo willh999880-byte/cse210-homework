@@ -3,7 +3,7 @@ public class Receptions : Event
     private string _RSVP;
 
 
-    public Receptions(string rsvp, Addresses address) : base("Reception", "Sends a thing to email", "10/07/2027", 10, address)
+    public Receptions(string rsvp, Addresses address) : base("Reception", "Reservation required", "10/07/2027", 10, address)
     {
         _RSVP = rsvp;
 
@@ -16,12 +16,12 @@ public class Receptions : Event
     }
      public override string StandardDetails()
     {
-        return $"Title:{GetTitle()} Reception Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
+        return $"Title:{GetTitle()}\nReception Description:{GetDescription()} \nDate:{GetDate()} \nTime:{GetTime()} \nAddress:{GetAddresses().GetAddress()}";
     }
 
     public override string ShortDescription()
     {
-        return $"Event Type:Reception  Title:{GetTitle()} Reception Date:{GetDate()}";
+        return $"Event Type:Reception \nTitle:{GetTitle()} Reception Date:{GetDate()}";
     }
 
 }
