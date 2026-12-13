@@ -1,4 +1,3 @@
-using System.Security.Cryptography.X509Certificates;
 
 public class Running:Activity
 {
@@ -12,9 +11,7 @@ public class Running:Activity
 
     public override double GetDistance()
     {
-         double total_distance = ((_distance * 50) / 1000.0) * 0.62;
-
-        return total_distance;
+        return _distance;
     }
 
 
@@ -28,7 +25,7 @@ public class Running:Activity
 
     public override double GetPace()
     {
-        double user_pace = Getlength() /_distance;
+        double user_pace = Getlength() /GetDistance();
         return user_pace;
     }
 }
