@@ -11,7 +11,7 @@ public class OutdoorGatherings : Event
     }
      public override string StandardDetails()
     {
-        return $"Title: Outdoor Gathering's Event Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses()}";
+        return $"Title: Outdoor Gathering's Event Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
     }
 
     public override string ShortDescription()

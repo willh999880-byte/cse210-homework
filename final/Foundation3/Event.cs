@@ -10,9 +10,9 @@ public abstract class Event
 
     private Addresses _address;
 
-    public Event(string plan, string description, string date, int time, Addresses address)
+    public Event(string Type, string description, string date, int time, Addresses address)
     {
-        _event = plan;
+        _event = Type;
         _description = description;
         _date = date;
         _time = time;
@@ -43,6 +43,9 @@ public abstract class Event
 
     public Addresses GetAddresses()
     {
+
+
+        
         return _address; 
     }
 

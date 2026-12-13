@@ -9,6 +9,7 @@ public class Addresses
 
     public string GetAddress()
     {
+     
         return _address;
     }
 }
