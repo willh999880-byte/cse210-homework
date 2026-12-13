@@ -2,7 +2,7 @@ public class Biking : Activity
 {
     private double _speed;
 
-    public Biking(double speed) : base("1/1/1996",1000)
+    public Biking(double speed) : base("01 January, 1996",1000)
     {
         _speed = speed;
     }

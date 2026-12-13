@@ -3,7 +3,7 @@ public class Running:Activity
 {
     private double _distance;
 
-    public Running(double distance):base("10/12/2027", 10)
+    public Running(double distance):base("21 December, 1956", 10)
     {
         _distance = distance;
     }

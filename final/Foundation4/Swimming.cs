@@ -2,7 +2,7 @@ public class Swimming : Activity
 {
     private int _laps;
 
-    public Swimming(int laps):base("9/21/2004", 10)
+    public Swimming(int laps):base("10 October, 2004", 10)
     {
         _laps = laps;
     }
