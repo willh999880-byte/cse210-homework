@@ -9,17 +9,17 @@ public class Biking : Activity
 
      public override double GetDistance()
     {
-        double total_distance =  * 50 / 1000 * 0.62;
+        double _time = Getlength() /60;
 
-        return total_distance;
+        return _speed * _time;
     }
 
 
     public override double GetSpeed()
     {
-        _speed = (GetDistance()/Getlength()) * 60;
+        double user_speed = (GetDistance()/Getlength()) * 60;
 
-        return _speed;
+        return user_speed;
     }
 
 
