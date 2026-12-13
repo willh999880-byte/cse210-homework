@@ -2,8 +2,10 @@ using System;
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        Console.WriteLine("Hello Foundation4 World!");
+
+        Activity activity1 = new Running(12.0);
+        Console.WriteLine($"{activity1.GetSummary()}");
     }
 }

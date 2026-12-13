@@ -39,7 +39,7 @@ private int  _length;
 
     public string GetSummary()
     {
-        return $"{_date} {GetType()}({_length}min): Distance{GetDistance()} miles,Speed{GetSpeed()} mph,Pace: {GetPace()} min per mile";
+        return $"{_date} {GetType()}({_length}min): Distance {GetDistance()} miles, Speed {GetSpeed()} mph,Pace: {GetPace()} min per mile";
     }
 
 
