@@ -8,10 +8,15 @@ class Program
         Activity activity1 = new Running(12.0);
         Activity activity2 = new Biking(300.0);
         Activity activity3 = new Swimming(400);
-        Console.WriteLine($"{activity1.GetSummary()}\n");
+        List<Activity> activities = [];
+        activities.Add(activity1);
+        activities.Add(activity2);
+        activities.Add(activity3);
 
-        Console.WriteLine($"{activity2.GetSummary()}\n");
+        foreach(Activity activity in activities)
+        {
+            Console.WriteLine(activity.GetSummary());
+        }
 
-        Console.WriteLine($"{activity3.GetSummary()}");
     }
 }
