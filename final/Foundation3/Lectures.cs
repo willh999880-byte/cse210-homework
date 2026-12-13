@@ -18,7 +18,7 @@ public class Lectures:Event
 
     public override string EventSpecificDetails()
     {
-        return $"Event Type:{GetType()}\nSpeaker: {_speaker} \nMax Capacity: {_capacity}\n";
+        return $"Event Type:Lecture \nSpeaker: {_speaker} \nMax Capacity: {_capacity}\n";
     }
 
     public override string ShortDescription()

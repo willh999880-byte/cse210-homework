@@ -12,16 +12,16 @@ public class Receptions : Event
 
     public override string EventSpecificDetails()
     {
-        return $"RSVP Email: {_RSVP}";
+        return $"Event Type:Reception\n RSVP Email:{_RSVP}";
     }
      public override string StandardDetails()
     {
-        return $"Title:{_RSVP}'s Reception Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
+        return $"Title:{GetTitle()} Reception Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
     }
 
     public override string ShortDescription()
     {
-        return $"Event Type:Reception  Title:{_RSVP} Reception Date:{GetDate()}";
+        return $"Event Type:Reception  Title:{GetTitle()} Reception Date:{GetDate()}";
     }
 
 }

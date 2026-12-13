@@ -12,15 +12,15 @@ public class OutdoorGatherings : Event
 
      public override string EventSpecificDetails()
     {
-        return $"Weather: {_weather}";
+        return $"Event Type:Outdoor Gathering\nWeather: {_weather}";
     }
      public override string StandardDetails()
     {
-        return $"Title:{GetType} Event Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
+        return $"Title:{GetTitle()} \nEvent Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
     }
 
     public override string ShortDescription()
     {
-        return $"Event Type:Outdoor Gathering   Weather:{_weather}   Gathering Date:{GetDate()}";
+        return $"Event Type:Outdoor Gathering  Title:{GetTitle()}  \nGathering Date:{GetDate()}";
     }
 }
