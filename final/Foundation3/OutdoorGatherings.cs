@@ -9,9 +9,14 @@ public class OutdoorGatherings : Event
     {
         _weather = weather;
     }
+
+     public override string EventSpecificDetails()
+    {
+        return $"Weather: {_weather}";
+    }
      public override string StandardDetails()
     {
-        return $"Title: Outdoor Gathering's Event Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
+        return $"Title:{GetType} Event Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";
     }
 
     public override string ShortDescription()

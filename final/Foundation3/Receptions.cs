@@ -10,6 +10,10 @@ public class Receptions : Event
     }
 
 
+    public override string EventSpecificDetails()
+    {
+        return $"RSVP Email: {_RSVP}";
+    }
      public override string StandardDetails()
     {
         return $"Title:{_RSVP}'s Reception Description:{GetDescription()} Date:{GetDate()} Time:{GetTime()} Address:{GetAddresses().GetAddress()}";

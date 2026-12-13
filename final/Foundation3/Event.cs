@@ -10,9 +10,9 @@ public abstract class Event
 
     private Addresses _address;
 
-    public Event(string Type, string description, string date, int time, Addresses address)
+    public Event(string Title, string description, string date, int time, Addresses address)
     {
-        _event = Type;
+        _event = Title;
         _description = description;
         _date = date;
         _time = time;
@@ -21,7 +21,7 @@ public abstract class Event
     }
 
 
-    public string Getevent()
+    public string GetTitle()
     {
         return _event;
     }
@@ -51,8 +51,10 @@ public abstract class Event
 
     public string EventDetails()
     {
-        return $"{ShortDescription()}: {StandardDetails()} ";
+        return $"{EventSpecificDetails()}\n{StandardDetails()}";
     }
+
+    public abstract string EventSpecificDetails();
 
     public abstract string StandardDetails();
 
