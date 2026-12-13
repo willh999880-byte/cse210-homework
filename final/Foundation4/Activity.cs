@@ -17,7 +17,7 @@ private int  _length;
 
     public virtual double GetDistance()
     {
-         double total_distance =_laps * 50 / 1000 * 0.62;
+         double total_distance = 110 *2;
 
         return total_distance;
         
@@ -30,12 +30,16 @@ private int  _length;
         return speed;
     }
 
-    public virtual double GetPace();
+    public virtual double GetPace()
+    {
+        double user_pace = 60/4;
+        return user_pace;
+    }
 
 
     public string GetSummary()
     {
-        return $"{_date}";
+        return $"{_date} {GetType()}({_length}min): Distance{GetDistance()} miles,Speed{GetSpeed()} mph,Pace: {GetPace()} min per mile";
     }
 
 
